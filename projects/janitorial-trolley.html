@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design of a Janitorial Trolley &mdash; Walker Bush</title>
+<meta name="description" content="Janitorial trolley redesign developed in Siemens NX for improved maneuverability, safety, organization, and use in narrow workspaces.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <div class="logo"><a href="../index.html">Walker Bush</a></div>
+    <div class="nav-links">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="detail-head">
+  <div class="wrap">
+    <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+    <div class="pmeta">Product Design &middot; Siemens NX &middot; Team Project</div>
+    <h1>Design of a Janitorial Trolley</h1>
+    <p class="lede">Redesigned a traditional janitorial cart to improve <strong>maneuverability, safety, and organization</strong> in narrow hallways and crowded workspaces. The final concept uses a compact 22 &times; 40-inch body while maintaining storage for essential cleaning supplies.</p>
+  </div>
+</header>
+
+<div class="detail-body">
+  <div class="wrap">
+
+    <figure class="project-video">
+      <video controls muted loop playsinline preload="metadata" poster="../images/janitorial-trolley-final.png">
+        <source src="../images/janitorial-trolley-demo.mp4" type="video/mp4">
+        Your browser does not support embedded video.
+      </video>
+      <figcaption>Janitorial trolley design preview</figcaption>
+    </figure>
+
+    <div class="carousel">
+      <button class="car-btn prev" aria-label="Previous photos" onclick="document.getElementById('trolley-gallery').scrollBy({left:-document.getElementById('trolley-gallery').clientWidth,behavior:'smooth'})">&lsaquo;</button>
+      <div class="car-track gallery contain-images" id="trolley-gallery">
+        <figure><img src="../images/janitorial-trolley-final.png" alt="Final CAD model of the janitorial trolley"><figcaption>Final design &mdash; compact janitorial trolley</figcaption></figure>
+        <figure><img src="../images/janitorial-trolley-wheel.png" alt="Engineering drawing of the janitorial trolley caster wheel"><figcaption>Swivel caster wheel &mdash; component drawing</figcaption></figure>
+        <figure><img src="../images/janitorial-trolley-exploded.png" alt="Exploded CAD view of the janitorial trolley assembly"><figcaption>Final design &mdash; exploded assembly view</figcaption></figure>
+        <figure><img src="../images/janitorial-trolley-brake.png" alt="Engineering drawing of the janitorial trolley hand brake"><figcaption>Hand brake &mdash; detailed drawing</figcaption></figure>
+      </div>
+      <button class="car-btn next" aria-label="More photos" onclick="document.getElementById('trolley-gallery').scrollBy({left:document.getElementById('trolley-gallery').clientWidth,behavior:'smooth'})">&rsaquo;</button>
+    </div>
+
+    <div class="p-cols">
+      <div class="p-col">
+        <h4>Engineering Work</h4>
+        <ul>
+          <li>Researched existing janitorial carts to identify common issues with weight, storage, safety, and maneuverability</li>
+          <li>Created and compared multiple concepts using criteria such as braking, accessibility, corrosion resistance, and load capacity</li>
+          <li>Developed the selected concept in Siemens NX and refined the layout for better organization and ease of use</li>
+          <li>Incorporated modular shelving, separated wet and dry storage, ergonomic controls, and a lightweight aluminum frame</li>
+        </ul>
+      </div>
+      <div class="p-col">
+        <h4>Troubleshooting &amp; Outcome</h4>
+        <ul>
+          <li>Balanced the need for a smaller cart with enough space to carry essential cleaning supplies</li>
+          <li>Improved maneuverability by using a narrow frame and 360-degree swivel casters for tighter turns</li>
+          <li>Added hand brakes, wheel locks, and secure tool clips to improve control and reduce safety risks</li>
+          <li>Developed a final concept with a 22 &times; 40-inch footprint and an estimated capacity of 100&ndash;150 pounds</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tags">
+      <span class="tag">Siemens NX</span><span class="tag">CAD</span><span class="tag">Engineering Design</span><span class="tag">Product Benchmarking</span><span class="tag">Concept Development</span><span class="tag">Decision Matrices</span><span class="tag">Ergonomics</span><span class="tag">Material Research</span>
+    </div>
+
+    <section class="presentation" aria-labelledby="presentation-title">
+      <div class="presentation-head">
+        <div>
+          <h2 id="presentation-title">Full Project Presentation</h2>
+          <p>View the team's complete 42-slide research, design methodology, concept development, Siemens NX drawings, material analysis, and conclusions.</p>
+        </div>
+        <a class="presentation-link" href="../documents/janitorial-trolley-presentation.pdf" target="_blank" rel="noopener">Open presentation &rarr;</a>
+      </div>
+      <div class="pdf-shell">
+        <iframe src="../documents/janitorial-trolley-presentation.pdf#view=FitH" title="Design of a Janitorial Trolley project presentation" loading="lazy" tabindex="-1"></iframe>
+      </div>
+    </section>
+
+    <div class="proj-nav">
+      <a href="wind-turbine.html">&larr; Previous: Wind Turbine Design</a>
+      <a href="fluid-systems.html">Next: Fluid Systems &rarr;</a>
+    </div>
+
+  </div>
+</div>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="mailto:bushwe@miamioh.edu">bushwe@miamioh.edu</a>
+      <a href="https://www.linkedin.com/in/walker-bush-856b57390" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="copyright">&copy; 2026 Walker Bush</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><img src="" alt="Enlarged project photo"></div>
+<script>
+  const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');
+  document.querySelectorAll('.gallery img').forEach(i=>i.addEventListener('click',()=>{lbImg.src=i.src;lbImg.alt=i.alt;lb.classList.add('open')}));
+  lb.addEventListener('click',()=>lb.classList.remove('open'));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
