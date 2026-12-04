@@ -78,6 +78,8 @@ h2{font-size:1.9rem;font-weight:700}
 .pcard-media img,.pcard-media video{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
 }
+.pcard-media.contain-media{background:#f4f6f8}
+.pcard-media.contain-media img{object-fit:contain;padding:18px}
 .pcard-media img.kenburns{animation:kenburns 18s ease-in-out infinite alternate}
 @keyframes kenburns{
   from{transform:scale(1) translate(0,0)}
@@ -156,6 +158,10 @@ h2{font-size:1.9rem;font-weight:700}
   color:#cfd8df;font-size:.78rem;
   padding:26px 12px 9px;pointer-events:none;
 }
+.car-track.contain-images img{
+  object-fit:contain;
+  background:#f4f6f8;
+}
 .car-btn{
   position:absolute;top:50%;transform:translateY(-50%);z-index:5;
   width:42px;height:42px;border-radius:50%;
@@ -177,6 +183,23 @@ h2{font-size:1.9rem;font-weight:700}
 .proj-nav{display:flex;justify-content:space-between;gap:16px;margin-top:56px;padding-top:28px;border-top:1px solid var(--border)}
 .proj-nav a{color:var(--muted);font-size:.92rem}
 .proj-nav a:hover{color:var(--accent)}
+
+/* EMBEDDED PROJECT PRESENTATION */
+.presentation{margin:8px 0 48px}
+.presentation-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:18px}
+.presentation-head h2{font-size:1.45rem;margin-bottom:4px}
+.presentation-head p{color:var(--muted);font-size:.92rem;max-width:650px}
+.presentation-link{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid rgba(63,208,201,.45);border-radius:8px;
+  background:var(--accent-dim);padding:9px 15px;font-size:.86rem;font-weight:600;
+}
+.presentation-link:hover{background:rgba(63,208,201,.2);text-decoration:none}
+.pdf-shell{
+  height:680px;overflow:hidden;border:1px solid var(--border);
+  border-radius:10px;background:var(--panel-2);
+}
+.pdf-shell iframe{display:block;width:100%;height:100%;border:0}
 
 /* CONTACT / FOOTER */
 footer{
@@ -205,4 +228,6 @@ footer p{color:var(--muted);font-size:.9rem;margin-bottom:16px}
   .g3,.g2{grid-template-columns:1fr}
   .gallery img{height:240px}
   header.hero{padding:56px 0}
+  .presentation-head{align-items:flex-start;flex-direction:column;gap:12px}
+  .pdf-shell{height:500px}
 }

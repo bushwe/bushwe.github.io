@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design of an Emergency Stretcher &mdash; Walker Bush</title>
+<meta name="description" content="Emergency stretcher design project featuring an adjustable scissor-lift mechanism, aluminum frame, locking casters, and detailed CAD drawings.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <div class="logo"><a href="../index.html">Walker Bush</a></div>
+    <div class="nav-links">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="detail-head">
+  <div class="wrap">
+    <a class="back-link" href="../index.html#projects">&larr; Back to projects</a>
+    <div class="pmeta">Mechanical Design &middot; CAD &middot; Team Project</div>
+    <h1>Design of an Emergency Stretcher</h1>
+    <p class="lede">Developed a manually operated emergency stretcher that safely supports patients while providing <strong>adjustable height, stable braking, easy steering, and collapsible components</strong> for transport and loading. The design combines a lightweight aluminum frame with a pin-indexed scissor-lift mechanism and locking caster wheels.</p>
+  </div>
+</header>
+
+<div class="detail-body">
+  <div class="wrap">
+
+    <div class="carousel">
+      <button class="car-btn prev" aria-label="Previous photos" onclick="document.getElementById('stretcher-gallery').scrollBy({left:-document.getElementById('stretcher-gallery').clientWidth,behavior:'smooth'})">&lsaquo;</button>
+      <div class="car-track gallery contain-images" id="stretcher-gallery">
+        <figure><img src="../images/stretcher-final-model.png" alt="Final CAD model of the adjustable emergency stretcher"><figcaption>Final model &mdash; adjustable stretcher assembly</figcaption></figure>
+        <figure><img src="../images/stretcher-wheel-drawing.png" alt="Engineering drawing of the stretcher caster wheel"><figcaption>Locking caster wheel &mdash; component drawing</figcaption></figure>
+        <figure><img src="../images/stretcher-scissor-leg-exploded.png" alt="Exploded engineering drawing of the stretcher scissor-lift mechanism"><figcaption>Scissor-lift mechanism &mdash; exploded assembly</figcaption></figure>
+        <figure><img src="../images/stretcher-hand-brake-drawing.png" alt="Engineering drawing of the stretcher hand brake"><figcaption>Hand brake &mdash; detailed drawing</figcaption></figure>
+      </div>
+      <button class="car-btn next" aria-label="More photos" onclick="document.getElementById('stretcher-gallery').scrollBy({left:document.getElementById('stretcher-gallery').clientWidth,behavior:'smooth'})">&rsaquo;</button>
+    </div>
+
+    <div class="p-cols">
+      <div class="p-col">
+        <h4>Engineering Work</h4>
+        <ul>
+          <li>Established design requirements for patient support, mobility, stability, comfort, and loading access</li>
+          <li>Researched existing emergency stretchers, safety standards, and operator ergonomics</li>
+          <li>Developed a lightweight aluminum frame with scissor-style folding legs and four height positions</li>
+          <li>Created detailed concepts for the upper frame, caster frame, adjustment plates, pivot brackets, pins, and hardware</li>
+        </ul>
+      </div>
+      <div class="p-col">
+        <h4>Troubleshooting &amp; Outcome</h4>
+        <ul>
+          <li>Adjusted the frame and scissor-leg geometry to align the pivot points at each height position</li>
+          <li>Added bushings, spacers, and clearance between links to reduce interference and pivot wear</li>
+          <li>Simplified the pin system using clevis pins and cotter-pin retainers for easier assembly</li>
+          <li>The outcome is a detailed CAD-ready design concept; load capacity, pin shear, bearing stress, braking, and locking safety still require physical testing before patient use</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tags">
+      <span class="tag">CAD</span><span class="tag">Mechanical Design</span><span class="tag">Scissor-Lift Mechanism</span><span class="tag">6061-T6 Aluminum</span><span class="tag">Locking Casters</span><span class="tag">Design for Assembly</span><span class="tag">Teamwork</span>
+    </div>
+
+    <section class="presentation" aria-labelledby="presentation-title">
+      <div class="presentation-head">
+        <div>
+          <h2 id="presentation-title">Full Project Presentation</h2>
+          <p>View the team's complete 29-slide design process, research, component drawings, cost analysis, and conclusions.</p>
+        </div>
+        <a class="presentation-link" href="../documents/emergency-stretcher-presentation.pdf" target="_blank" rel="noopener">Open presentation &rarr;</a>
+      </div>
+      <div class="pdf-shell">
+        <iframe src="../documents/emergency-stretcher-presentation.pdf#view=FitH" title="Design of an Emergency Stretcher project presentation" loading="lazy" tabindex="-1"></iframe>
+      </div>
+    </section>
+
+    <div class="proj-nav">
+      <a href="acebot.html">&larr; Previous: Acebott Robot</a>
+      <a href="wind-turbine.html">Next: Wind Turbine Design &rarr;</a>
+    </div>
+
+  </div>
+</div>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="mailto:bushwe@miamioh.edu">bushwe@miamioh.edu</a>
+      <a href="https://www.linkedin.com/in/walker-bush-856b57390" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="copyright">&copy; 2026 Walker Bush</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><img src="" alt="Enlarged project photo"></div>
+<script>
+  const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');
+  document.querySelectorAll('.gallery img').forEach(i=>i.addEventListener('click',()=>{lbImg.src=i.src;lbImg.alt=i.alt;lb.classList.add('open')}));
+  lb.addEventListener('click',()=>lb.classList.remove('open'));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
